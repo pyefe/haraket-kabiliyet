@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Dayanıklılık Egzersizleri</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+    color: white;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ÜST YAPIMCI YAZISI */
+.yapimci {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #00ffff;
+    margin-top: 10px;
+    animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #00ffff; }
+    to { text-shadow: 0 0 25px #ff00cc; }
+}
+
+/* Başlık */
+h1 {
+    text-align: center;
+    font-size: 40px;
+    background: linear-gradient(90deg, #ff00cc, #00ffff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* Kutular animasyon */
+.box {
+    background: #1f1f1f;
+    padding: 15px;
+    border-radius: 15px;
+    margin-top: 20px;
+    opacity: 0;
+    transform: translateY(50px);
+    animation: fadeUp 1s forwards;
+}
+
+.box:nth-child(3) { animation-delay: 0.3s; }
+.box:nth-child(4) { animation-delay: 0.6s; }
+.box:nth-child(5) { animation-delay: 0.9s; }
+.box:nth-child(6) { animation-delay: 1.2s; }
+.box:nth-child(7) { animation-delay: 1.5s; }
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h2 {
+    color: #00ffff;
+}
+</style>
+</head>
+
+<body>
+
+<div class="yapimci">
+⚡ YAPIMCI: OSMAN EFE TOPAK ⚡
+</div>
+
+<h1>DAYANIKLILIK EGZERSİZLERİ</h1>
+
+<div class="box">
+<h2>Giriş</h2>
+<p>Dayanıklılık, uzun süre yorulmadan hareket edebilme gücüdür.</p>
+</div>
+
+<div class="box">
+<h2>Önemi</h2>
+<ul>
+<li>Kalp sağlığı</li>
+<li>Enerji artışı</li>
+<li>Stres azaltma</li>
+</ul>
+</div>
+
+<div class="box">
+<h2>Egzersizler</h2>
+<ul>
+<li>Koşu</li>
+<li>Yürüyüş</li>
+<li>Yüzme</li>
+<li>İp atlama</li>
+</ul>
+</div>
+
+<div class="box">
+<h2>Program</h2>
+<ul>
+<li>Pazartesi: Yürüyüş</li>
+<li>Salı: Koşu</li>
+<li>Çarşamba: Dinlenme</li>
+</ul>
+</div>
+
+<div class="box">
+<h2>Sonuç</h2>
+<p>Düzenli spor sağlıklı yaşam sağlar.</p>
+</div>
+
+</body>
+</html>
